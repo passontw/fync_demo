@@ -1,0 +1,53 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "fyne-demo-web",
+  "outputfilename": "fyne-demo-web",
+  "frontend:install": "",
+  "frontend:build": "",
+  "frontend:dev:watcher": "",
+  "frontend:dev:serverUrl": "",
+  "author": {
+    "name": "Fyne Demo",
+    "email": "demo@example.com"
+  },
+  "info": {
+    "companyName": "Fyne Demo Company",
+    "productName": "Fyne Demo Web App",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright......",
+    "comments": "Wails Hello World 示例應用程式"
+  },
+  "nsfw": false,
+  "build": {
+    "appargs": "",
+    "assetdir": "frontend",
+    "buildmode": "build",
+    "compiler": "",
+    "delveport": 40000,
+    "devMode": "",
+    "dpr": 1,
+    "env": "",
+    "externalpanic": "",
+    "flags": "",
+    "forcedarkmode": false,
+    "garbleargs": "",
+    "keep": "",
+    "ldflags": "",
+    "mode": "",
+    "nocolourconsole": false,
+    "nopackage": true,
+    "nsis": null,
+    "obfuscated": false,
+    "platform": "",
+    "race": false,
+    "resumableconsole": false,
+    "skipbindings": false,
+    "tags": "",
+    "trimpath": false,
+    "upx": false,
+    "upxflags": "",
+    "verbosity": 1,
+    "webview2": "embed",
+    "windowsconsole": false
+  }
+}

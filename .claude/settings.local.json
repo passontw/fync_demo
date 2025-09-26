@@ -18,7 +18,16 @@
       "Bash(go run:*)",
       "Bash(make:*)",
       "Bash(chmod:*)",
-      "Bash(./run.sh)"
+      "Bash(./run.sh)",
+      "WebFetch(domain:fyne.io)",
+      "Bash(go get:*)",
+      "Bash(go install:*)",
+      "Bash(./test.sh:*)",
+      "Bash(bash:*)",
+      "Bash(wails dev:*)",
+      "Bash(wails:*)",
+      "Bash(pkill:*)",
+      "Bash(./status.sh)"
     ],
     "deny": [],
     "ask": []
