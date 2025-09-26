@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:docs.fyne.io)",
+      "Bash(mkdir:*)",
+      "WebFetch(domain:wails.io)",
+      "WebFetch(domain:dysfunctionalx.hashnode.dev)",
+      "WebFetch(domain:fynelabs.com)",
+      "Bash(go mod:*)",
+      "Bash(go build:*)",
+      "Bash(go env:*)",
+      "Bash(go clean:*)",
+      "Bash(go list:*)",
+      "Bash(grep:*)",
+      "Bash(CGO_LDFLAGS_ALLOW=\"-framework\" go run cmd/native/main.go)",
+      "Bash(CGO_LDFLAGS_ALLOW=\".*\" go run cmd/native/main.go)",
+      "Bash(go run:*)",
+      "Bash(make:*)",
+      "Bash(chmod:*)",
+      "Bash(./run.sh)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
